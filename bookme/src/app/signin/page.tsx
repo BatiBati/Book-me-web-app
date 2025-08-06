@@ -17,6 +17,7 @@ const ClientOnlyStars = dynamic(() => import("../signup/_components/Stars"), {
   ssr: false,
 });
 
+
 const step1Schema = z.object({
   email: z.string().email("Зөв имэйл хаяг оруулна уу"),
   password: z.string().min(8, "Нууц үг дор хаяж 8 тэмдэгт байх ёстой"),
